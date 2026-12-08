@@ -1,0 +1,9 @@
+# Never commit complaint data or narrative-level files
+*.csv
+*.zip
+*.parquet
+data/
+coding/
+!outputs/audit/*.csv
+.DS_Store
+__pycache__/
